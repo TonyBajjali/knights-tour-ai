@@ -6,7 +6,7 @@ A knight must visit every square of a chessboard exactly once. This graduation p
 200-year-old rule with tree search, reinforcement learning and a neural network, then tries to turn
 the search's decisions into rules that a person can read.
 
-In our experiments it did not, and the reasons are the interesting part. The decision tree learned
+In our experiments the answer was no, and the reasons are the interesting part. The decision tree learned
 from the search turned out to be the old rule again, without its safety check. This describes one
 small network and one kind of board, not neural search in general.
 
