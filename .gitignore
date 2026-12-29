@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+output/
+
+# Pickled models can run code when loaded. Use .npz files.
+*.pkl
+*.pt
+*.pth
+*.joblib
+
+# Original logs and network: not part of this release
+/data/original/*.csv
+/models/*.npz
+
+# Submitted reports contain personal details
+*.pdf
+*.docx
+
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "obstacles": [
+    0,
+    10,
+    20
+  ],
+  "boards": 200,
+  "search_boards": 12,
+  "simulations": 1000,
+  "seed": 2025,
+  "board_size": 10,
+  "python": "3.12.2",
+  "packages": {
+    "numpy": "1.26.4",
+    "scikit-learn": "1.4.1.post1",
+    "torch": "2.9.1+cpu"
+  }
+}

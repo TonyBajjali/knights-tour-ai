@@ -1,0 +1,11 @@
+# Tested with Python 3.12 on Windows.
+numpy==1.26.4
+scikit-learn==1.5.2
+matplotlib==3.8.3
+
+# Analyze_Decisions.py
+pandas==2.2.1
+seaborn==0.13.2
+
+# Tests
+pytest==9.0.3
